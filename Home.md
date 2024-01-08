@@ -3,4 +3,4 @@ Hi, I am Windsor Koh. I am on exchange from Singapore (NUS) -- I'm a Year 3 stud
 Journals:
 * [[Account Set-up|Account Set-up]]
 
-{{CC-BY}}
+[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
