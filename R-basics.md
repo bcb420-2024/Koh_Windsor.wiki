@@ -8,6 +8,7 @@ Running `library()` gives me a whole list of Packages in library ‘/usr/local/l
 Running `search()` gives me a subset that is currently loaded in the console \
 Typing `<alt>-<up-arrow>` shifts a line (or selected block) up or down, while holding `<alt>` while selecting things allows you to select columns. \
 
+I had cloned the R project from github \
 I successfully installed the seqinr package that was not installed previously \
 Running `seqinr::words(3, c("A", "G", "C", "U"))` gives all 3 character permutations given the alphabet list provided. \
 aaindex is the list of 544 physicochemical and biological properties for the 20 amino-acids.
