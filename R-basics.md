@@ -1,6 +1,7 @@
 Putting it here in case I forget: \
 I need to cd into course folder, then run: `docker run -e PASSWORD=changeit \
-  -v "$(PWD)":/home/rstudio/projects -p 8787:8787 \`
+  -v "$(PWD)":/home/rstudio/projects -p 8787:8787 \` \
+Then, go to `http://localhost:8787/`
 
 ## R specific commands
 Running `library()` gives me a whole list of Packages in library ‘/usr/local/lib/R/site-library’. \
