@@ -1,6 +1,6 @@
 Putting it here in case I forget: \
 I need to cd into course folder, then run: `docker run -e PASSWORD=changeit \
-  -v "$(PWD)":/home/rstudio/projects -p 8787:8787 \` \
+  -v "$(PWD)":/home/rstudio/projects -p 8787:8787 \ risserlin/bcb420-base-image:winter2024-arm64` \
 Then, go to `http://localhost:8787/`
 
 ## R specific commands
