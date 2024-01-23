@@ -11,7 +11,26 @@ Typing `<alt>-<up-arrow>` shifts a line (or selected block) up or down, while ho
 I had cloned the R project from github \
 I successfully installed the seqinr package that was not installed previously \
 Running `seqinr::words(3, c("A", "G", "C", "U"))` gives all 3 character permutations given the alphabet list provided. \
-aaindex is the list of 544 physicochemical and biological properties for the 20 amino-acids.
+aaindex is the list of 544 physicochemical and biological properties for the 20 amino-acids. \
+
+## Subsetting
+### Basic
+* `dat[sample(1:N, 3), 1:3]` gets: 3 random rows from 1 to N of the first three columns 
+* `dat[order(dat[ , 2]), ]` gets: all rows, ordered by the values in the 2nd column (of all columns) 
+* `dat[-1, c(1,4)]` gets: all rows except the first, of the first and fourth columns 
+* `dat$X1[1:3]` gets: the first three rows of the 'X1' column
+### Logic
+* `dat[dat[ , 4] > 0 & dat[ , 5] < 0, ]` gets: all rows where 4th and 5th column are both > 0 (of all columns) 
+* Note to use single `$` (and) or `|` (or) to avoid short-circuiting!
+* `dat[apply(dat[ , 4:8], 1, function(x){all(x < 0.5)}), ]` gets: all rows that return TRUE for the function(x) (i.e. all columns' values in the rows < 0.5 
+* `length(tf$seqLen > tf$seqLen[tf$name == 'abc'])` gets: the number of rows where their seqLen is greater than the seqLen of abc's
+### Regex 
+* `grep("^[a-z]", dat[ , 3])` gets: _the positions of_ all rows of the third column that STARTS with a lowercase alphabet (a-z)
+* `grepl("[^a-z]", dat[ , 3])` gets: _a logical vector of_ all rows of the third column that contains anything that IS NOT a lowercase alphabet (a-z) `(i.e. FALSE FALSE TRUE TRUE FALSE)`
+* `dat[grep("^[a-z]", dat[ , 3])]` gets: all rows of the third column that contains anything that STARTS with a-z
+* `colnames(dat)[grep("^X", colnames(dat))]` gets: all colnames that start with X
+* `unlist(strsplit(tolower(s), "")` splits a string (or a vector of strings) into a list of individual characters 
+
 
 ## License
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
