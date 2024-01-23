@@ -21,7 +21,7 @@ aaindex is the list of 544 physicochemical and biological properties for the 20 
 * `dat$X1[1:3]` gets: the first three rows of the 'X1' column
 ### Logic
 * `dat[dat[ , 4] > 0 & dat[ , 5] < 0, ]` gets: all rows where 4th and 5th column are both > 0 (of all columns) 
-* Note to use single `$` (and) or `|` (or) to avoid short-circuiting!
+* Note to use single `$` (and) or `|` (or) to give vectorised output (TRUE FALSE TRUE FALSE) and avoid short-circuiting (stops at a FALSE)!
 * `dat[apply(dat[ , 4:8], 1, function(x){all(x < 0.5)}), ]` gets: all rows that return TRUE for the function(x) (i.e. all columns' values in the rows < 0.5 
 * `length(tf$seqLen > tf$seqLen[tf$name == 'abc'])` gets: the number of rows where their seqLen is greater than the seqLen of abc's
 ### Regex 
@@ -29,7 +29,7 @@ aaindex is the list of 544 physicochemical and biological properties for the 20 
 * `grepl("[^a-z]", dat[ , 3])` gets: _a logical vector of_ all rows of the third column that contains anything that IS NOT a lowercase alphabet (a-z) `(i.e. FALSE FALSE TRUE TRUE FALSE)`
 * `dat[grep("^[a-z]", dat[ , 3])]` gets: all rows of the third column that contains anything that STARTS with a-z
 * `colnames(dat)[grep("^X", colnames(dat))]` gets: all colnames that start with X
-* `unlist(strsplit(tolower(s), "")` splits a string (or a vector of strings) into a list of individual characters 
+* `unlist(strsplit(tolower(s), split = "")` splits a string (or a vector of strings) into a vector of individual characters 
 
 
 ## License
