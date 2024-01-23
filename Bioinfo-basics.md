@@ -6,6 +6,7 @@
 * FPKM (fragments per kilobase of transcript per million mapped reads) is used to reduce reads to transcripts, and is good for calculating fold-changes of expression levels. 
 ### Analysis
 <img width="664" alt="Screenshot 2024-01-23 at 11 27 47 AM" src="https://github.com/bcb420-2024/Koh_Windsor/assets/97509680/c1cedee3-dc13-4de2-ab97-a3c4a6e9c11d">
+
 * Going to Geo Browser, hierarchical clustering, then visualisation using a heatmap allows for identification of genes with similar expression profiles.
 * In general, significant differential expression is mathematically determined for genes that have low variance within groups and large differences between groups.
 * Having noisy samples and thus multiple testing (to obtain averages) also require statistical correction (since if an experiment is repeated enough, anything can happen!). 
