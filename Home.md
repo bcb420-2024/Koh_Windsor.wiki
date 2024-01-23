@@ -4,6 +4,7 @@ I am Windsor Koh. I am on exchange from Singapore (NUS) -- I'm a Year 3 student 
 # Journals
 * [[Account Set-up]]
 * [[R basics]]
+* [[Bioinfo basics]]
 
 # Insights
 * [[insights!]]
