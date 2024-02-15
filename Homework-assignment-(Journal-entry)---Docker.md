@@ -4,3 +4,6 @@ After docker run, the image created was `bcb420-deseq-image:latest`, and can be 
 
   
 Within my R notebook, hardest part was to compute the fold change. Achieved this with a basic for loop but there is hard-coding involved.
+
+## License
+[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
