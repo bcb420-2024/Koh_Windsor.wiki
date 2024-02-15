@@ -6,3 +6,5 @@ This was done by filtering for Homo sapiens, RNA seq, published in the last 5 ye
 This particular dataset fulfilled the requirements for the assignment, as there were at least 2 different groups (control, and MEKi, ERKi) involved.
 
 
+## License
+[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
