@@ -14,6 +14,7 @@ I am Windsor Koh. I am on exchange from Singapore (NUS) -- I'm a Year 3 student 
 * [[Homework assignment (Journal entry) - Docker]]
 * [[Homework assignment (Dataset)]]
 * [[Assignment 1]]
+* [[Homework assignment (Annotation sources)]]
 
 # License
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
