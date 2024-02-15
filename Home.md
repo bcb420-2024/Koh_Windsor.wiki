@@ -6,11 +6,13 @@ I am Windsor Koh. I am on exchange from Singapore (NUS) -- I'm a Year 3 student 
 * [[R basics]]
 * [[Bioinfo basics]]
 
+
 # Insights
 * [[insights!]]
 
 # Assignments
 * [[Homework assignment (Journal entry) - Docker]]
+* [[Homework assignment (Dataset)]]
 * [[Assignment 1]]
 
 # License
