@@ -1,6 +1,6 @@
-My annotation dataset is [[ https://www.genome.jp/kegg/ ]] KEGG: Kyoto Encyclopedia of Genes and Genomes.
+My annotation dataset is KEGG: Kyoto Encyclopedia of Genes and Genomes, which can be accessed via  [[ https://www.genome.jp/kegg/ ]] .
 
-It was initiated in 1995, and uses RefSeq or GenBank (only for organisms) for gene annotation. It can be accessed through the KEGG API, which is a REST-style API to access the database. It can also be accessed online through the website, or KEGG FTP (but for paid subscribers only). 
+It was initiated in 1995, and uses RefSeq or GenBank (only for organisms) for gene annotation. It can be accessed through the KEGG API, which is a REST-style API to access the database. It can also be accessed online through the website earlier, or KEGG FTP (but for paid subscribers only). 
 
 The data is split into some of the following databases (not all are listed):
 * KEGG PATHWAY: for pathways
