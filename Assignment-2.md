@@ -1,3 +1,6 @@
+The link for my R Markdown notebook: https://github.com/bcb420-2024/Koh_Windsor/blob/main/A2_KohWindsor.Rmd 
+The link for my html notebook: https://github.com/bcb420-2024/Koh_Windsor/blob/main/A2_KohWindsor.html
+
 Please note that running the Rmd may require other files such as:
 https://github.com/bcb420-2024/Koh_Windsor/blob/main/A2_references.bib and https://github.com/bcb420-2024/Koh_Windsor/blob/main/style.css
 
