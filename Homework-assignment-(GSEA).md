@@ -1,7 +1,9 @@
 ## problems
-I faced a huge problem when trying to get the gsea file path. I was using the local path directory, when I should actually be using the path directory through the Docker port (the terminal window of Rstudio in Docker). 
+I was unable to run the docker image with GSEA, since I used a Macbook with M1/2 chip.
 
-I also have the error below:
+I thus tried to add GSEA locally. I faced a huge problem when trying to get the gsea file path. I was using the local path directory, when I should actually be using the path directory through the Docker port (the terminal window of Rstudio in Docker). I resolved this.
+
+I then faced the error below:  
 `openjdk version "11.0.20.1" 2023-08-24`  
 `OpenJDK Runtime Environment (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04)`  
 `OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mode)`  
