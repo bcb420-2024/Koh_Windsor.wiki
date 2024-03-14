@@ -16,5 +16,30 @@ The initial regex code leaded to no outputs and thus an error. I thus tried to p
 
 This issue got resolved once i reverted to using and correcting the regex.
 
+## questions
+### Explain the reasons for using each of the above parameters.
+no IEA is selected, since IEA are electronic records that are not reviewed and may contain low quality and unchecked data. Gene set max and min are chosen to give a more stringent requirement for genesets, as only genesets with a smaller number of genes are more probable in exhibiting a certain function.
+
+### What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? 
+
+mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION  
+immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+### For each of the genesets answer the below questions:
+#### What is its pvalue, ES, NES and FDR associated with it.
+
+mesenchymal: pvalue: 0.000 | ES: 0.86 | NES: 2.54 | FDR: 0.000
+immunoreactive: pvalue: 0.000 | ES: -0.86 | NES: -2.86 | FDR: 0.000
+
+#### How many genes in its leading edge?
+mesenchymal: 82
+immunoreactive: 58
+
+#### What is the top gene associated with this geneset.
+mesenchymal: FBN1
+immunoreactive: GBP4
+
 ## License
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
+[Subramanian, A., Tamayo, P., et al. (2005, PNAS).](https://www.pnas.org/content/102/43/15545)
+[Mootha, V. K., Lindgren, C. M., et al. (2003, Nature Genetics).](http://www.nature.com/ng/journal/v34/n3/abs/ng1180.html)
